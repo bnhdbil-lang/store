@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: wocart-update
 description: >-
   Update runbook for a self-hosted Wocart store (formerly CodFlow) that is
@@ -12,6 +13,8 @@ description: >-
   the developer asks to update or upgrade Wocart (or CodFlow), pull the latest
   release, apply new migrations, or move an existing dashboard to Vercel. For
   a first install, use wocart-setup.
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # Wocart update — agent runbook

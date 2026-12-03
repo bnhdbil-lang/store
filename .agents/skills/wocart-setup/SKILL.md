@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: wocart-setup
 description: >-
   Setup runbook for a self-hosted Wocart store (formerly CodFlow). An AI agent
@@ -9,6 +10,8 @@ description: >-
   puts them on the developer's domains, and verifies the result. Use when a
   developer wants to set up or deploy Wocart (or CodFlow) for the first time.
   For an install that already exists, use the wocart-update skill instead.
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # Wocart setup — agent runbook

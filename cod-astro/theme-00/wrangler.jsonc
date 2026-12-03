@@ -1,5 +1,5 @@
 {
-  "name": "codflow-os-theme00",
+  "name": "bernichou-storefront",
   "main": "@astrojs/cloudflare/entrypoints/server",
   "compatibility_date": "2026-04-22",
   "compatibility_flags": ["nodejs_compat"],
@@ -13,5 +13,6 @@
   },
   "observability": {
     "enabled": true
-  }
+  },
+  "routes": [{ "pattern": "bernichou.dpdns.org", "custom_domain": true }]
 }
