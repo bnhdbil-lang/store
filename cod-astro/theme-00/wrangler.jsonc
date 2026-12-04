@@ -14,5 +14,8 @@
   "observability": {
     "enabled": true
   },
-  "routes": [{ "pattern": "bernichou.com", "custom_domain": true }]
+  "routes": [
+    { "pattern": "bernichou.com", "custom_domain": true },
+    { "pattern": "www.bernichou.com/*", "zone_name": "bernichou.com" }
+  ]
 }
