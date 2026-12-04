@@ -14,5 +14,5 @@
   "observability": {
     "enabled": true
   },
-  "routes": [{ "pattern": "bernichou.dpdns.org", "custom_domain": true }]
+  "routes": [{ "pattern": "bernichou.com", "custom_domain": true }]
 }
